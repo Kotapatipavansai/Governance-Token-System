@@ -1,0 +1,15 @@
+[package]
+name = "governance_token_system"
+version = "1.0.0"
+authors = []
+
+[addresses]
+pavan_addr="0x1ef0a0d860d9a1bd4ee3c2e9360cdb58d3fb6b4a24bfc35158e1626c57f001d4"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
